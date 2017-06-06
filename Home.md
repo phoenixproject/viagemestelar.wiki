@@ -4,8 +4,6 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 1. [Home](https://github.com/phoenixproject/template/wiki)  
 
-Diagramas
+# Diagramas do Projeto
 
-# Diagramas Diversos do Projeto
-
-[Diagramas Diversos do Projeto](https://github.com/phoenixproject/viagemestelar/tree/master/_MEDIA)
+[Diagramas do Projeto](https://github.com/phoenixproject/viagemestelar/tree/master/_MEDIA)
