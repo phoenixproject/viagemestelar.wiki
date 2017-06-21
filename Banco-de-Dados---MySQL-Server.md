@@ -223,3 +223,177 @@ ALTER TABLE Tipo_Arma AUTO_INCREMENT = 0;
 
 delete from Tipo_Nave;
 ALTER TABLE Tipo_Nave AUTO_INCREMENT = 0;
+
+
+# Dicionário_de_dados
+
+## Tabela Tipo_Nave 
+#### Coluna: tp_nave
+- Descrição: Código do Tipo de Nave
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: ds_tp_nave
+- Descrição: Descrição do nome da nave
+- Tipo: Varchar
+- Tamanho: 30
+- Observações NOT NULL
+
+## Tabela Tipo_Arma 
+#### Coluna: tp_arma
+- Descrição: Código do Tipo de Arma
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: ds_tp_arma
+- Descrição: Descrição do nome da arma
+- Tipo: Varchar
+- Tamanho: 30
+- Observações NOT NULL
+
+## Tabela Tipo_Usuario 
+#### Coluna: tp_usuario
+- Descrição: Código do Tipo de Usuário
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: ds_tp_usuario
+- Descrição: Descrição do tipo de usuário
+- Tipo: Varchar
+- Tamanho: 20
+- Observações NOT NULL
+
+## Tabela Tipo_Atividade 
+#### Coluna: tp_atividade
+- Descrição: Código do Tipo de Atividade
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: ds_tp_atividade
+- Descrição: Descrição do tipo de atividade
+- Tipo: Varchar
+- Tamanho: 30
+- Observações NOT NULL
+
+## Tabela Usuario 
+#### Coluna: cd_usuario
+- Descrição: Código do Usuário
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: email
+- Descrição: Guarda o email do usuário
+- Tipo: Varchar
+- Tamanho: 70
+- Observações NOT NULL
+
+#### Coluna: passoword
+- Descrição: Armazena a senha do usuário
+- Tipo: Varchar
+- Tamanho: 30
+- Observações NOT NULL
+
+#### Coluna: tp_usuario
+- Descrição: Chave que identifica a tabela Tipo_Usuario
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+## Tabela Atividade 
+#### Coluna: cd_atividade
+- Descrição: Código da atividade
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: dt_atividade
+- Descrição: Guarda a data em que atividade aconteceu
+- Tipo: Datetime
+- Tamanho: Padrão Datetime
+- Observações NOT NULL
+
+#### Coluna: cd_usuario
+- Descrição: Armazena a chave que faz referência à tabela Usuario
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+#### Coluna: tp_atividade
+- Descrição: Chave que identifica a tabela Tipo_Atividade
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+## Tabela Configuracao 
+#### Coluna: cd_configuracao
+- Descrição: Código da Configuração do Sistema
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: ds_configuracao
+- Descrição: Guarda a descrição da configuração
+- Tipo: Varchar
+- Tamanho: 50
+- Observações NOT NULL
+
+#### Coluna: nivel_dificuldade
+- Descrição: Armazena o valor número do nível de dificuldade do jogo
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações NOT NULL
+
+## Tabela Partida 
+#### Coluna: cd_partida
+- Descrição: Código da Partida do Jogo
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: pontos
+- Descrição: Guarda a pontuação obtida durante a partida
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações NOT NULL
+
+#### Coluna: cd_combinacao
+- Descrição: Chave que identifica a tabela Combinacao
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+#### Coluna: cd_configuracao
+- Descrição: Chave que identifica a tabela Configuracao
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+#### Coluna: cd_atividade
+- Descrição: Chave que identifica a tabela Atividade
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+## Tabela Combinacao
+#### Coluna: cd_combinacao
+- Descrição: Código da tabela Combinacao
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): PK, auto increment de passo 1
+
+#### Coluna: tp_nave
+- Descrição: Chave que identifica a tabela Tipo_Nave
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
+
+#### Coluna: tp_arma
+- Descrição: Chave que identifica a tabela Tipo_Arma
+- Tipo: Integer
+- Tamanho: Padrão Integer
+- Observações (PK/FK): FK, NOT NULL
