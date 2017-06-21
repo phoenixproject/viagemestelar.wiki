@@ -2,6 +2,16 @@
 ## Diagramas para exemplificar a solução  
 <!--### Diagrama de Projeto de Domínio a partir do EDMX do Entity Framework no modelo Database First.-->
 
+# Padrao_De_Logica_Negocio
+
+### Modelo de Domínio
+
+Justificativa de Não Uso: o modelo de domínio se baseia na existência de classes que já tem acesso ao de banco de dados no mesmo local onde é definido domínio e limitando-se a transações que utilizam apenas a este. Portanto o não uso desta lógica de negócio justifica-se pelo fato de existirem serviços externos (web services) que precisam acessar diretamente a área de banco de dados sem utilizar o domínio.
+
+### Roteiro de Transação
+
+Justificativa do Uso: o modelo de roteiro de transação baseia-se na aplicação de casos de uso da regra de negócio. O uso de classes Apl (de aplicação) é utilizado por conta de acesso tanto de web services quanto de camada de interface humana e que dessas originam-se requisições de diferente natureza do domínio do problema.
+
 # Arquitetura_de_Software
 
 ### CDP - Camada de Domínio do Problema
