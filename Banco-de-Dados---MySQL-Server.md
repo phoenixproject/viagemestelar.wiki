@@ -4,7 +4,7 @@ O projeto Viagem Estelar guarda os dados num banco de dados disponível via webs
 
 # Mini-Mundo
 
-<!--[Descrição do Mini-Mundo](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Requisitos-(GRE,-n%C3%ADvel-G)#mini-mundo)-->
+[Descrição do Mini-Mundo](https://github.com/phoenixproject/viagemestelar/#3_mini_mundo)
 
 # Interface
 
