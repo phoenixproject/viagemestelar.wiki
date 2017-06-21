@@ -86,7 +86,7 @@ Esta tabela guarda a relação entre tipos de arma e nave.
 # Modelo Lógico
 ![Modelo Lógico](https://github.com/phoenixproject/viagemestelar/blob/development-cliente/_MEDIA/diagrama_modelo_logico_sql_developer.png)
 
-# Modelo_Físico
+# Modelo_Fisico
 
 ## Script de Criação das tabelas e do banco (MySQL Server)
 
