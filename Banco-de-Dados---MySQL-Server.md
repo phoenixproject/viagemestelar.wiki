@@ -18,78 +18,208 @@ O projeto Viagem Estelar guarda os dados num banco de dados disponível via webs
 <!--![diagrama de classe](http://i.imgur.com/1grgBpM.png)-->
 
 # Decisões de projeto
-* Imagem: decidimos guardar as imagens em uma tabela separada. Na verdade, não guardamos a imagem no banco de dados, e sim o path onde esta imagem pode ser encontrada no diretório do servidor
-* Participante_Aprender, Participante_Ensinar e Participante_Hobbie: escolhemos centralizar os itens numa única tabela e guardar as relações em tabelas separadas para facilitar a utilização do banco nas funções de match do aplicativo mobile e aumentar a clareza na visualização do banco
-* Usuario: escolhemos centralizar o login tanto de participante quanto NAC em uma única tabela, para facilitar modularizar o código e a aplicação de criptografia no futuro
-* Area_atuação: resolvemos guardar as áreas de atuação dos NAC separadamente para facilitar a criação de relações entre NAC's num projeto futuro
+* Combinacao: foi decidido que um usuário pode ter uma mescla de tipos de nave e tipos de arma e que estas combinações seriam armazenadas no banco de dados para jogador poder requisitar N tipos de combinações distintas já pré determinadas.
+* Tipo_Arma, Tipo_Nave: foi decidido que o jogo terá 3 tipos de arma e 3 tipos de arma que serão expansíveis.
+* Usuario: Guardar a informação do usuário diz respeito ter a data de criação do usuário na base de dados, armazenar seu email e password para controle de acesso e saber se qual o nível de acesso este usuário terá no sistema.
+* Tipo_Usuario: Guardar as informações do usuário na tabela Usuario apenas com valores números poderia ser uma alternativa, mas isso não resolveria a forma normal para campos multi valorados, portanto a tabela Tipo_Usuario guarda não só o código referente a seu registro, mas também a descrição do tipo de permissão daquele usuário.
+* Configuracao: Bem como a tabela Tipo_Usuario, a tabela Configuracao armazena dados referentes a dificuldade do jogo, tanto a descrição do nível de dificuldade, quanto um valor numérico que representa este nível.
+* Tipo_Atividade: Toda a vez em que o usuário faz algum tipo de atividade que envolve o servidor, o sistema define qual o tipo de atividade qual o tipo de atividade ele estará fazendo naquele momento, portanto foi decidido que esta tabela irá armazenar a descrição para esta ação..
+* Atividade: Foi definido que a tabela Atividade deverá armazenar toda a data quando o usuário fizer algum tipo de movimentação no sistema, bem o tipo de atividade que está fazendo (se é um simples login, se passou de uma fase no jogo, quando acumulou mais pontos, etc).
+* Partida: A necessidade desta tabela surgiu para armazenar o total de pontos que o usuário faz a cada partida em que joga, qual a combinação de nave e arma que ele utilizou, qual o nível de dificuldade e a data do acontecimento. A função desta tabela é funcionar como uma espécie de log.
 
 # Descrição dos dados
-### Usuário
+### Usuario
 Esta tabela guarda os dados básicos de um usuário qualquer.  
-* email: guarda o email de um usuário, utilizado para fazer login no sistema
-* senha: guarda a senha do usuário  
+* cd_usuario: guarda a chave primária contendo o código do usuário;
+* email: guarda o email de um usuário, utilizado para fazer login no sistema;
+* password: guarda a senha do usuário;  
+* dt_criacao: guarda a data de criação do usuário no sistema;
+* tp_usuario: armazena a chave que indica o tipo do usuário que faz referência a um nível de permissão de acesso;
 
-### Participante
-Esta tabela guarda os dados de um participante registrado no aplicativo mobile.  
-* nome: guarda o nome de um participante
-* dt_nascimento: guarda a data de nascimento de um participante
-* telefone: guarda o telefone de um participante
-* geolocalização: guarda a localização atual de um participante
-* imagem: guarda a fotografia de um participante  
+### Tipo_Usuario
+Esta tabela guarda os dados do tipo de usuário que pode acessar o sistema
+* tp_usuario: guarda o código da tabela;
+* ds_tp_usuario: guarda a descrição do tipo de permissão de acesso ao sistema;
 
-### Item
-Esta tabela guarda os diversos tipos de preferências de cada participante.  
-* nome: guarda o nome de um item (futebol, violão, php, etc)  
+### Atividade
+Esta tabela guarda as informações relativas a quando o usuário se loga no sistema.
+* cd_atividade: guarda o código da tabela, a chave primária;
+* dt_atividade: guarda a informação de quando a atividade aconteceu no sistema;
+* tp_atividade: guarda a chave que faz referência à descrição do tipo de atividade que o usuário está exercendo;
 
-### NAC
-Esta tabela guarda os NAC's de cada campus do IFES.  
-* nome_representante: guarda o nome do responsável por um NAC
-* telefone: guarda o telefone de contato do NAC  
+### Tipo_Atividade
+Esta tabela guarda as descrição dos tipos de atividades existentes no sistema.
+* tp_atividade: guarda a chave primária da tabela;
+* ds_tp_atividade: guarda a descrição do tipo de atividade a que se refere o registro;
 
-### Campus
-Esta tabela guarda os diversos campus do IFES.  
-* local: guarda o nome do local onde fica o respectivo campus do IFES  
+### Configuracao
+Esta tabela guarda informações pertinentes ao nível de dificuldade do jogo;
+* cd_configuracao: guarda o código (chave primária) da tabela em questão;
+* ds_configuracao: armazena a descrição do nível de dificuldade do jogo;
+* nivel_dificuldade: contém o valor númerico que representa um certo nível de dificuldade;
 
-### Area_atuação
-Esta classe guarda as diversas áreas de atuação dos NAC.  
-* nome: guarda uma área de atuação de um NAC  
+### Partida
+Esta tabela guarda as informações referente a todas as partidas que foram finalizadas durante o jogo.
+* cd_partida: guarda a chave primária da tabela;
+* pontos: guarda os pontos que foram feitos durante aquela partida;
+* cd_combinacao: armazena a chave que faz referência a tabela Combinacao;
+* cd_configuracao: armazena a chave que faz referência a tabela que guarda o nível de dificuldade da partida;
+* cd_atividade: guarda a chave da tabela que armazena informações de login;
 
-### Participante_Hobbie, Participante_Aprender e Participante_Ensinar
-Estas tabelas guardam as diferentes relações entre participantes e itens.  
+### Tipo_Nave
+Estas tabela guarda informações do tipo de nave que poderá ser utilizada durante o jogo.
+* tp_nave: guarda a chave primária da tabela;
+* ds_tp_nave: armazena a descrição que identifica o registro junto a seu código;
 
-### Nac_Area_Atuação
-Esta tabela guarda as relações entre NAC's e áreas de atuação.
+### Tipo_Arma
+Esta tabela guarda a informação do tipo de arma que pode ser utilizada durante o jogo.
+* tp_arma: guarda o código (chave primária) da tabela;
+* ds_tp_arma: armazena a descrição do tipo de arma que pode ser utilizada;
+
+### Combinacao
+Esta tabela guarda a relação entre tipos de arma e nave.
+* cd_combinacao: guarda o código (chave primária) da tabela;
+* tp_nave: armazena o código referente a tabela Tipo_Nave;
+* tp_arma: guarda o código referente a tabela Tipo_Arma;
+
 
 # Modelo Lógico
-![Modelo Lógico](http://i.imgur.com/lVSTcEA.jpg)
+![Modelo Lógico](https://github.com/phoenixproject/viagemestelar/blob/development-cliente/_MEDIA/diagrama_modelo_logico_sql_developer.png)
 
 # Modelo Físico
-O SQL de criação do banco pode ser encontrado no [GitHub forkado do Prof. Moisés](https://github.com/cayodonatti/Topicos-Trabalho-BD2). O nome do arquivo é CreateDBPostgres.sql.
 
+## Script de Criação das tabelas e do banco (MySQL Server)
 
-# Insert Aplicado nas Tabelas do Banco de Dados
+CREATE SCHEMA IF NOT EXISTS `viagemestelar`;
+USE `viagemestelar`;
 
-## Detalhamento das Informações  
+CREATE TABLE IF NOT EXISTS  Tipo_Usuario (
+	tp_usuario          integer not null AUTO_INCREMENT,
+	ds_tp_usuario       varchar(30) not null,
+	PRIMARY KEY(tp_usuario)
+);
 
-<!--O nosso grupo optou por construir nossa própria biblioteca de geração de dados, focada diretamente no escopo do nosso trabalho. Para tal, foram utilizados três listas contendo todos os nomes, nomes do meio e sobrenomes registrados nos Estados Unidos.  
+CREATE TABLE IF NOT EXISTS  Tipo_Nave (
+	tp_nave		        integer not null AUTO_INCREMENT,
+	ds_tp_nave          varchar(30) not null,
+	PRIMARY KEY(tp_nave)
+);
 
-Essa biblioteca gera objetos do tipo participante (utilizados pelo sistema mobile para trabalhar com os participantes inscritos no aplicativo), e foi implementado um cursor para cada banco onde são feitas a carga de dados para o banco.  
-Nosso grupo optou por fazer a carga utilizando as funções que serão posteriormente citadas, construídas especificamente para ser utilizadas em testes. Essas funções fazem verificação de dados no banco para validar uma inserção, por isso são bem mais lentas que um INSERT cru.  
+CREATE TABLE IF NOT EXISTS  Tipo_Arma (
+	tp_arma	            integer not null AUTO_INCREMENT,
+	ds_tp_arma	        varchar(30) not null,
+	PRIMARY KEY(tp_arma)
+);
 
-O tempo para executar o insert inicial foi de 31 horas. Foram inseridos 250 mil participantes, cada um gerando um total de 1 milhão de linhas em cada uma das três tabelas de relações entre participante/item.  
-Após diversas otimizações nas procedures visando aumento na performance, o tempo total para inserir a mesma quantidade de dados foi o seguinte:  
+CREATE TABLE IF NOT EXISTS  Tipo_Atividade (
+	tp_atividade        integer not null AUTO_INCREMENT,
+	ds_tp_atividade     varchar(30) not null,
+	PRIMARY KEY(tp_atividade)
+);
 
-![Tempo total](http://i.imgur.com/8co2DRp.png)  
+CREATE TABLE IF NOT EXISTS  Configuracao (
+	cd_configuracao     integer not null AUTO_INCREMENT,
+	ds_configuracao     varchar(50) not null,
+	nivel_dificuldade 	integer not null,
+	PRIMARY KEY(cd_configuracao)
+);
 
-Lembrando que a segunda carga foi feita com o banco já populado, enquanto a primeira foi feita com o banco vazio. Logo, o tempo pós-otimização poderia ser ainda menor!  
-Já no SQL Server, tivemos o seguinte resultado:  
+CREATE TABLE IF NOT EXISTS Combinacao (
+    cd_combinacao       integer not null AUTO_INCREMENT,
+    ds_combianacao      varchar(30) not null,
+    tp_nave             integer not null,
+	tp_arma             integer not null,
+	PRIMARY KEY(cd_combinacao)
+);
 
-![](http://i.imgur.com/T6CiZNA.png)  
-Diferença razoável, né?  
+CREATE TABLE IF NOT EXISTS Atividade (
+    cd_atividade        integer not null AUTO_INCREMENT,
+    dt_atividade        datetime not null,
+	cd_usuario			integer not null,
+    tp_atividade        integer not null,
+	PRIMARY KEY(cd_atividade)
+);
 
-Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.-->
+CREATE TABLE IF NOT EXISTS Partida (
+    cd_partida	        integer not null AUTO_INCREMENT,
+	pontos				integer not null,
+	cd_combinacao		integer not null,
+	cd_atividade		integer not null,    
+	PRIMARY KEY(cd_partida)
+);
 
-## foo
-## Inclusão do Script para criação de tabela e inserção dos dados  
+CREATE TABLE IF NOT EXISTS Usuario (
+    cd_usuario          integer not null AUTO_INCREMENT,
+    tp_usuario          integer not null,
+	email               varchar(70) not null,
+	password            varchar(30) not null,
+	dt_criacao          date not null, 
+	PRIMARY KEY(cd_usuario)
+);
 
-<!--O script de geração de dados está neste repositório do github, na pasta [MimAcher.GeradorDados](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.GeradorDados). O script de inserção está em [MimAcher.Postgres](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.Postgres). Conforme dito anteriormente, os Insert's foram feitos utilizando as functions do banco, que serão detalhadas posteriormente.-->
+ALTER TABLE Combinacao ADD CONSTRAINT FK_Combinacao_Tipo_Nave_tp_nave FOREIGN KEY (tp_nave) REFERENCES Tipo_Nave(tp_nave);
+ALTER TABLE Combinacao ADD CONSTRAINT FK_Combinacao_Tipo_Arma_tp_arma FOREIGN KEY (tp_arma) REFERENCES Tipo_Arma(tp_arma);
+
+ALTER TABLE Usuario ADD CONSTRAINT FK_Usuario_Tipo_Usuario_tp_usuario FOREIGN KEY (tp_usuario) REFERENCES Tipo_Usuario(tp_usuario);
+
+ALTER TABLE Atividade ADD CONSTRAINT FK_Atividade_Tipo_Atividade_tp_atividade FOREIGN KEY (tp_atividade) REFERENCES Tipo_Atividade(tp_atividade);
+ALTER TABLE Atividade ADD CONSTRAINT FK_Atividade_Usuario_cd_usuario FOREIGN KEY (cd_usuario) REFERENCES Usuario(cd_usuario);
+
+ALTER TABLE Partida ADD CONSTRAINT FK_Partida_Atividade_cd_atividade FOREIGN KEY (cd_atividade) REFERENCES Atividade(cd_atividade);
+ALTER TABLE Partida ADD CONSTRAINT FK_Partida_Combinacao_cd_combinacao FOREIGN KEY (cd_combinacao) REFERENCES Combinacao(cd_combinacao);
+ALTER TABLE Partida ADD CONSTRAINT FK_Partida_Configuracao_cd_configuracao FOREIGN KEY (cd_configuracao) REFERENCES Configuracao(cd_configuracao);
+
+## Script com inserção de valores iniciais das tabelas 
+
+-- Tabela Tipo_Usuario
+insert into Tipo_Usuario values('','Admin');
+insert into Tipo_Usuario values('','Usuário');
+
+-- Tabela Tipo_Nave
+insert into Tipo_Nave values('','Stardust (E27-01)');
+insert into Tipo_Nave values('','Space Discovery (ASX-99)');
+insert into Tipo_Nave values('','Super Estellar (D3R-777)');
+
+-- Tabela Tipo_Arma
+insert into Tipo_Arma values('','Lasershot');
+insert into Tipo_Arma values('','Gun Bomb');
+insert into Tipo_Arma values('','Flash Machine Gun');
+
+-- Tabela Tipo_Atividade
+insert into Tipo_Atividade values('','Login em Cliente');
+insert into Tipo_Atividade values('','Login no Servidor');
+insert into Tipo_Atividade values('','Pontução Básica');
+
+-- Tabela Configuracao
+insert into Configuracao values('','Easy',1);
+insert into Configuracao values('','Medium',2);
+insert into Configuracao values('','Hard',3);
+
+## Script para limpeza de todas as tabela do banco de dados
+
+delete from Usuario;
+ALTER TABLE Usuario AUTO_INCREMENT = 0;
+
+delete from Atividade;
+ALTER TABLE Atividade AUTO_INCREMENT = 0;
+
+delete from Partida;
+ALTER TABLE Partida AUTO_INCREMENT = 0;
+
+delete from Combinacao;
+ALTER TABLE Combinacao AUTO_INCREMENT = 0;
+
+delete from Configuracao;
+ALTER TABLE Configuracao AUTO_INCREMENT = 0;
+
+delete from Tipo_Atividade;
+ALTER TABLE Tipo_Atividade AUTO_INCREMENT = 0;
+
+delete from Tipo_Usuario;
+ALTER TABLE Tipo_Usuario AUTO_INCREMENT = 0;
+
+delete from Tipo_Arma;
+ALTER TABLE Tipo_Arma AUTO_INCREMENT = 0;
+
+delete from Tipo_Nave;
+ALTER TABLE Tipo_Nave AUTO_INCREMENT = 0;
