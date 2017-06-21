@@ -89,7 +89,7 @@ Diferença razoável, né?
 
 Os arquivos de nomes podem ser obtidos no link http://www.outpost9.com/files/WordLists.html.-->
 
-[[my internal link|internal-ref]]
+[foo](#foo)
 ## Inclusão do Script para criação de tabela e inserção dos dados  
 
 <!--O script de geração de dados está neste repositório do github, na pasta [MimAcher.GeradorDados](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.GeradorDados). O script de inserção está em [MimAcher.Postgres](https://github.com/gmatozinho/MimAcher/tree/master/MimAcher.Postgres). Conforme dito anteriormente, os Insert's foram feitos utilizando as functions do banco, que serão detalhadas posteriormente.-->
