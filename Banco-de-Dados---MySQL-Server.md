@@ -195,7 +195,7 @@ insert into Configuracao values('','Easy',1);
 insert into Configuracao values('','Medium',2);
 insert into Configuracao values('','Hard',3);
 
-## Script para limpeza de todas as tabela do banco de dados
+## Script para limpeza de todas as tabelas do banco de dados
 
 delete from Usuario;
 ALTER TABLE Usuario AUTO_INCREMENT = 0;
