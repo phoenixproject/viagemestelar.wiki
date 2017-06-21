@@ -12,10 +12,10 @@ O projeto Viagem Estelar guarda os dados num banco de dados disponível via webs
 
 # Modelo Conceitual
 ## Notação Entidade Relacionamento
-<!--![Modelo Conceitual](http://i.imgur.com/wTWrzs3.jpg)-->
+[Modelo Conceitual](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_modelo_conceitual.png)
 
 ## Notação UML
-<!--![diagrama de classe](http://i.imgur.com/1grgBpM.png)-->
+[diagrama de classe](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png)
 
 # Decisões de projeto
 * Combinacao: foi decidido que um usuário pode ter uma mescla de tipos de nave e tipos de arma e que estas combinações seriam armazenadas no banco de dados para jogador poder requisitar N tipos de combinações distintas já pré determinadas.
