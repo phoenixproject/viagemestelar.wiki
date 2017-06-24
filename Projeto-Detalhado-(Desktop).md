@@ -1,6 +1,6 @@
 # Definição da arquitetura de software  
 
-## Diagrama para exemplificar a solução  
+## Diagrama_para_exemplificar_a_solução  
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_arquitetura_software.png?raw=true "Diagrama de Arquitetura de Software")
 
