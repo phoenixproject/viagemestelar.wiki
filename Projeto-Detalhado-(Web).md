@@ -37,19 +37,3 @@ Projeto responsável pela interface com o usuário. Neste caso em específico el
 ### CS - Camada de Webservice
 
 O Projeto de Webservice é responsável por levar até a camada de gerência de tarefa todas as requisições vindas do cliente.ao servidor.
-
-## Cliente
-
-Este projeto segue o padrão chamado de modelo de Domínio e trabalha com o modo de mapeamento de classes do pacote DotNet chamado Database First. Modalidade em que a criação das classes do Domínio são criadas a partir do modelo utilizado no banco de dados.
-
-### CIH/CCI/CDP - Camada de Interface Humana ou Interface com o Usuário, Camada de Controle de Interface e Camada de Domínio do Problema
-
-Projeto responsável pela interface com o usuário (CIU). Neste caso em específico ela também é divida em dois projetos, um responsável pela tela do jogo e outro por intermediar a comunicação das telas com a camada de gerência de tarefas, que por sua vez, especificamente na engine Unity, a camada de Domínio de Problema trabalha integrada a Camada de Controle de Interface.
-
-### CGT - Camada de Gerência de Tarefa
-
-Na camada de Lógica de Negócio (CLN) Projeto baseado no chamado Controle de Gerência de Tarefa (CGT no modelo MVC), na qual se encontra a regra de negócio do sistema. Sua função principal é intermediar as requisições feitas por outros projetos para que não tenham acesso direto a camada de repositório de dados (como no servidor). É o local onde a Regra de Negócio do sistema é aplicada.
-
-### CS - Camada de Serviço
-
-O cliente Unity não possui a Camada de Gerência de Dados (CGD), portanto todo o papel de consulta e inserção de dados é assumido pelo projeto de Webservice, que é responsável por levar até a Camada de Serviço do servidor todas as requisições vindas a partir do mesmo.
