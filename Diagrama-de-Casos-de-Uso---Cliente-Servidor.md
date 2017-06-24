@@ -1,4 +1,4 @@
-# Diagrama_De_Casos_De_Uso
+# Diagramas_De_Caso_De_Uso
 
 | Atributo | Valor |
 | --- | --- | 
