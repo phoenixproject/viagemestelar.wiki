@@ -1,6 +1,8 @@
 # Definição da arquitetura de software  
-## Diagramas para exemplificar a solução  
-<!--### Diagrama de Projeto de Domínio a partir do EDMX do Entity Framework no modelo Database First.-->
+
+## Diagrama para exemplificar a solução  
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_arquitetura_software.png?raw=true "Diagrama de Arquitetura de Software")
 
 # Padrao_De_Logica_Negocio
 
