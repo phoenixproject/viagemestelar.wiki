@@ -8,11 +8,11 @@
 
 ### Modelo de Domínio
 
-Justificativa de Não Uso: o modelo de domínio se baseia na existência de classes que já tem acesso ao de banco de dados no mesmo local onde é definido domínio e limitando-se a transações que utilizam apenas a este. Portanto o não uso desta lógica de negócio justifica-se pelo fato de existirem serviços externos (web services) que precisam acessar diretamente a área de banco de dados sem utilizar o domínio.
+Justificativa do Uso: o modelo de domínio se baseia na existência de classes que já tem acesso ao de banco de dados no mesmo local onde é definido domínio e limitando-se a transações que utilizam apenas a este. Portanto no projeto Desktop este modelo é utilizado, pois para que exista a iteração/integração entre a ferramenta engine Unity e o código C# é necessário que as classes associadas na Engine tenham atributos da classe, e consequentemente todo acesso da ferramenta sempre será a partir da classe de domínio. Visto isso, será a partir dessas classes que o acesso a gerência de tarefas (como acesso a web services) serão feitas, impondo a si mesmo a responsabilidade de tomada de decisões.
 
 ### Roteiro de Transação
 
-Justificativa do Uso: o modelo de roteiro de transação baseia-se na aplicação de casos de uso da regra de negócio. O uso de classes Apl (de aplicação) é utilizado por conta de acesso tanto de web services quanto de camada de interface humana e que dessas originam-se requisições de diferente natureza do domínio do problema.
+Justificativa do não Uso: o modelo de roteiro de transação baseia-se na aplicação de casos de uso da regra de negócio. O não uso de classes Apl (de aplicação) neste cliente desktop dá-se pelo fato de que todas as requisições feitas para o controle de gerência de tarefa são a partir de classes de domínio..
 
 # Arquitetura_de_Software
 
