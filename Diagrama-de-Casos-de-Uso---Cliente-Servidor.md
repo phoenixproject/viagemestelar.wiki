@@ -231,3 +231,6 @@ Protótipo de Ranking:
 Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_ver_ranking_jogo_servidor.png?raw=true "Caso de Uso - Ver ranking no servidor)")
+
+<br>
+fonte: https://balsamiq.com/products/mockups/
