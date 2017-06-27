@@ -10,7 +10,7 @@
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de usuários e do game prontos. | 
 | Frequência de uso: | Toda a vez em que alguém precisar acessar o jogo. | 
 | Campos: | Jogar, Opções, Login. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Jogar. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Jogar. | 
 | Fluxo Alternativo: | - | 
 | Fluxo de Exceção: | - |
 | Validações | - | 
@@ -33,7 +33,7 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de usuários e do game prontos. | 
 | Frequência de uso: | Toda a vez em que alguém precisar alterar parâmetros do jogo. | 
 | Campos: | Jogar, Opções, Login. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Opções. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Opções. | 
 | Fluxo Alternativo: | - | 
 | Fluxo de Exceção: | - |
 | Validações | - | 
@@ -56,7 +56,7 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de usuários pronta. | 
 | Frequência de uso: | Toda a vez em que alguém precisar acessar o jogo. | 
 | Campos: | Jogar, Opções, Login. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Login. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Login. | 
 | Fluxo Alternativo: | - | 
 | Fluxo de Exceção: | - |
 | Validações | - | 
@@ -79,9 +79,9 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de usuários pronta. | 
 | Frequência de uso: | Toda a vez em que for necessário o envio e recebimento de informações do servidor. | 
 | Campos: | email e password. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela de login e password é exibida. c) O usuário digita seu login, password e clica no botão login. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela de login e password é exibida. <br/> c) O usuário digita seu login, password e clica no botão login. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela de login e password é exibida. c) O usuário digita seu login, password e clica no botão login. d) O email ou senha digitados estão incorretos. e) Volta para o item "b" ou clica no botão fazer um novo cadastro |
+| Fluxo de Exceção: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela de login e password é exibida. <br/> c) O usuário digita seu login, password e clica no botão login. <br/> d) O email ou senha digitados estão incorretos. <br/> e) Volta para o item "b" ou clica no botão fazer um novo cadastro |
 | Validações | Os campos email e password são tidos como de preenchimento obrigatórios. | 
 
 Protótipo de tela de login:
@@ -102,7 +102,7 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de jogo pronta. | 
 | Frequência de uso: | Quando se quiser alterar o nível de dificuldade do jogo. | 
 | Campos: | nível de dificuldade, voltar para a tela inicial. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Opções. d) Em seguida, na tela em que se abrirá ele poderá alterar o nível de dificuldade clicando ao lado do direito da caixa onde está escrito nível de dificuldade e alterando os parâmetros númericos com o teclado. e) Clica no botão voltar para tela inicial. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Opções. <br/> d) Em seguida, na tela em que se abrirá ele poderá alterar o nível de dificuldade clicando ao lado do direito da caixa onde está escrito nível de dificuldade e alterando os parâmetros númericos com o teclado. <br/> e) Clica no botão voltar para tela inicial. | 
 | Fluxo Alternativo: | - | 
 | Fluxo de Exceção: | - |
 | Validações | O parâmetro nível de dificuldade só permite valores entre 1 e 3 | 
@@ -125,11 +125,11 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar estruturado com toda a rotina que diz respeito ao gerenciamento de jogo pronta. | 
 | Frequência de uso: | Quando se quiser alterar o nível de dificuldade do jogo. | 
 | Campos: | email, password, botão cadastrar, voltar para a tela inicial. | 
-| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Login. d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. e) O usuário digita seu login e password e clica no botão Cadastrar. f) Clica no botão voltar para a tela inicial. | 
+| Fluxo Principal: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Login. <br/> d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. <br/> e) O usuário digita seu login e password e clica no botão Cadastrar. <br/> f) Clica no botão voltar para a tela inicial. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção 1: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Login. d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. e) O usuário digita seu login e password e clica no botão Cadastrar. f) É informado que o email cadastrado tem formato inválido. |
-| Fluxo de Exceção 2: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Login. d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. e) O usuário digita seu login e password e clica no botão Cadastrar. f) É informado que o email já está cadastrado na base de dados. |
-| Fluxo de Exceção 3: | a) O usuário (jogador) mandar executar o aplicativo do jogo. b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. c) O usuário clica no link Login. d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. e) O usuário digita seu login e password e clica no botão Cadastrar. f) É informado que a senha não contém número de caracteres mínimos necessários. |
+| Fluxo de Exceção 1: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Login. <br/> d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. <br/> e) O usuário digita seu login e password e clica no botão Cadastrar. <br/> f) É informado que o email cadastrado tem formato inválido. |
+| Fluxo de Exceção 2: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Login. <br/> d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. <br/> e) O usuário digita seu login e password e clica no botão Cadastrar. <br/> f) É informado que o email já está cadastrado na base de dados. |
+| Fluxo de Exceção 3: | a) O usuário (jogador) mandar executar o aplicativo do jogo. <br/> b) Uma tela cotendo os itens Jogar, Opções e Login é exibida. <br/> c) O usuário clica no link Login. <br/> d) Em seguida, na tela em que se abrirá ele poderá cadastrar um novo login clicando no lado inferior direito da tela. <br/> e) O usuário digita seu login e password e clica no botão Cadastrar. <br/> f) É informado que a senha não contém número de caracteres mínimos necessários. |
 | Validações | O campo password não aceita senha com míninos de 6 caracteres e de máximo 20. | 
 
 Protótipo de tela de cadastro de login:
@@ -152,7 +152,7 @@ Digrama de Caso de Uso:
 | Campos: | - | 
 | Fluxo Principal: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
+| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. <br/> b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
 | Validações | - | 
 
 Protótipo de tela do jogo:
@@ -175,7 +175,7 @@ Digrama de Caso de Uso:
 | Campos: | - | 
 | Fluxo Principal: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. b) Ao completar chegar no fim da fase a tela do jogo se fecha mostrando sua pontuação. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
+| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. <br/> b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
 | Validações | - | 
 
 Protótipo de Ranking:
@@ -196,9 +196,9 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema do servidor deverá estar estruturado com todas as suas rotinas e hospedado em algum site. | 
 | Frequência de uso: | Toda a vez em que um usuário desejar se logar no servidor. | 
 | Campos: | email e password. | 
-| Fluxo Principal: | a) O usuário (jogador) digita o endereço do site do jogo no navegador. b) Uma tela de login e password é exibida. c) O usuário digita seu login, password e clica no botão login. | 
+| Fluxo Principal: | a) O usuário (jogador) digita o endereço do site do jogo no navegador. <br/> b) Uma tela de login e password é exibida. <br/> c) O usuário digita seu login, password e clica no botão login. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção: | a) O usuário (jogador) digita o endereço do site do jogo no navegador. b) Uma tela de login e password é exibida. c) O usuário digita seu login, password e clica no botão login. d) O email ou senha digitados estão incorretos. e) Volta para o item "b" ou clica no botão fazer um novo cadastro |
+| Fluxo de Exceção: | a) O usuário (jogador) digita o endereço do site do jogo no navegador. <br/> b) Uma tela de login e password é exibida. <br/> c) O usuário digita seu login, password e clica no botão login. <br/> d) O email ou senha digitados estão incorretos. <br/> e) Volta para o item "b" ou clica no botão fazer um novo cadastro |
 | Validações | Os campos email e password são tidos como de preenchimento obrigatórios. | 
 
 Protótipo de tela de login:
@@ -219,9 +219,9 @@ Digrama de Caso de Uso:
 | Pré condições: | O sistema deve estar hospedado em um servidor e estruturado com rotina que recebe dados vindos do cliente, bem como as tela de grid para exibir as informações. | 
 | Frequência de uso: | Toda a vez em que alguém se logar no servidor e clicar em dados das partidas. | 
 | Campos: | - | 
-| Fluxo Principal: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. b) Ao completar chegar no fim da fase a tela do jogo se fecha mostrando sua pontuação. | 
+| Fluxo Principal: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. <br/> b) Ao completar chegar no fim da fase a tela do jogo se fecha mostrando sua pontuação. | 
 | Fluxo Alternativo: | - | 
-| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
+| Fluxo de Exceção: | a) O usuário (jogador) controle a nave a partir das setas do teclado e atira nos inimigos com o a tecla espaço. <br/> b) Ao encostar em alguma nave ou asteroid a nave do jogador é destruída. |
 | Validações | - | 
 
 Protótipo de Ranking:
