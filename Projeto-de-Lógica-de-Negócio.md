@@ -1,17 +1,24 @@
-##### Projeto do Domínio
+### Projeto do Domínio
+
+###### projeto_dominio
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_cliente.png?raw=true "Modelo Domínio Cliente")
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Modelo de Domínio Servidor")
 
-##### Projeto da Aplicação
+### Projeto da Aplicação
+
+###### projeto_da_aplicacao
+
 apresentar diagramas de sequência e mapeamento dos casos de uso para classes
 #### 2.2.2.  Projeto da Interface com Usuário
 ##### Projeto da Visão
 apresentar protótipos de telas e diagramas de classes UML (caso realizado)
 OBS: Essa visão não tem nada a ver com Views de Banco de Dados
 
-##### Projeto da Interação Humana
+### Projeto da Interação Humana
+
+###### projeto_da_interacao_humana
 
 <!--apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.-->
 
