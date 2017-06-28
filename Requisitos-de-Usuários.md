@@ -1,8 +1,8 @@
-####### teste
-
 # 4 Requisitos de Usuários
 
 ### 4.1	Requisitos Funcionais (Histórias de Usuário)
+
+###### requisitos_funcionais
 
 | ID | Descrição | Prioridade | Pontos |
 | --- | --- | --- | --- |
@@ -23,6 +23,8 @@
 
 ### 4.2	Requisitos Não Funcionais
 
+###### requisitos_nao_funcionais
+
 | ID | Descrição | Prioridade | Categoria | Escopo |
 | --- | --- | --- | --- | --- |
 | RNF01 | Ao escolher o modo para iniciar o jogo o usuário deverá aguardar no máximo 5 segundos até que o jogo se inicie  | Desejável | 3 | Eficiência | RF03 | 
@@ -33,8 +35,9 @@
 | RNF06 | O admnistrador terá facilidade para gerar relatórios devido ao tipo de linguagem utilizada para criação do software no servidor.  | Desejável | 2 | Manutenbilidade | RF09 | 
 | RNF07 | O jogo terá um controle simplificado de operações no intuito de facilitar a experiência do usuário.  | Desejável | 3 | Usabilidade | RF01 | 
 
-
 ### 4.3	Regras de Negócio
+
+###### regras_de_negocio
 
 | ID | Descrição | Prioridade | 
 | --- | --- | --- |
