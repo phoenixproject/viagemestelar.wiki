@@ -1,7 +1,5 @@
 ##### Projeto do Domínio
 
-[Projeto Arquitetural Servidor Web - Padrão de Lógica de Negócio - Justificativa](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#padrao_de_logica_de_negocio)
-
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_cliente.png?raw=true "Modelo Domínio Cliente")
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Modelo de Domínio Servidor")
