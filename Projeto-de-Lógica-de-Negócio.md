@@ -32,3 +32,17 @@ OBS: Essa visão não tem nada a ver com Views de Banco de Dados
 <br>
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_interface_usuario_servidor.png?raw=true "Diagrama de Interface com o Usuário - Servidor")
 <br>
+
+### Projeto de Persistência dos Dados
+
+###### diagramas_de_sequencia
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_sequencia_login_servidor.png?raw=true "Diagrama de Sequência - Login do Usuário no Servidor")
+<br>
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_sequencia_listar_usuarios_servidor.png?raw=true "Diagrama de Sequência - Listar Usuários no Servidor")
+<br>
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_sequencia_adicionar_usuario_servidor.png?raw=true "Diagrama de Sequência - Adicionar Usuário no Servidor")
+<br>
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_sequencia_editar_usuario_servidor.png?raw=true "Diagrama de Sequência - Editar Usuário no Servidor")
+<br>
+
