@@ -2,7 +2,9 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 # Sumário:
 
-1. [Home](https://github.com/phoenixproject/template/wiki)  
+1. [Home](https://github.com/phoenixproject/template/wiki) 
+
+2. [Gerência de Requisitos - (https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos) 
 
 2. [Projeto Detalhado Desktop - Game](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop))  
 
