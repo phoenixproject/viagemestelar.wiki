@@ -10,7 +10,7 @@ O projeto Viagem Estelar surgiu a partir da necessidade de se construir um jogo 
 
 Os usuários deste sistema de jogo prezam prezam pela ação e interação constante que estimule a adrenalina.
 
-## 3 - Mini_Mundo
+## 3 - Mini Mundo
 
 ###### minimundo
 
