@@ -2,7 +2,7 @@
 
 O projeto Viagem Estelar guarda os dados num banco de dados disponível via webservice e utiliza-se de banco de dados MySQL Server.  
 
-# Mini-Mundo
+###### mini-mundo
 
 [Descrição do Mini-Mundo](https://github.com/phoenixproject/viagemestelar/#3_mini_mundo)
 
@@ -17,7 +17,10 @@ O projeto Viagem Estelar guarda os dados num banco de dados disponível via webs
 ## Notação UML
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Diagrama de Classe")
 
-# Decisões_de_projeto
+# Decisões de Projeto
+
+###### decisões_de_projeto
+
 * Combinacao: foi decidido que um usuário pode ter uma mescla de tipos de nave e tipos de arma e que estas combinações seriam armazenadas no banco de dados para jogador poder requisitar N tipos de combinações distintas já pré determinadas.
 * Tipo_Arma, Tipo_Nave: foi decidido que o jogo terá 3 tipos de arma e 3 tipos de arma que serão expansíveis.
 * Usuario: Guardar a informação do usuário diz respeito ter a data de criação do usuário na base de dados, armazenar seu email e password para controle de acesso e saber se qual o nível de acesso este usuário terá no sistema.
@@ -89,7 +92,9 @@ Esta tabela guarda a relação entre tipos de arma e nave.
 
 ![Modelo Lógico](https://github.com/phoenixproject/viagemestelar/blob/development-cliente/_MEDIA/diagrama_modelo_logico_sql_developer.png)
 
-# Modelo_Fisico
+# Modelo Físico
+
+###### modelo_fisico
 
 ## Script de Criação das tabelas e do banco (MySQL Server)
 
