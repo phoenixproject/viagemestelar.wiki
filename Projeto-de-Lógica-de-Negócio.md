@@ -17,7 +17,7 @@
 
 ###### projeto_da_visao
 
-!<-- apresentar protótipos de telas e diagramas de classes UML (caso realizado)
+<!-- apresentar protótipos de telas e diagramas de classes UML (caso realizado)
 OBS: Essa visão não tem nada a ver com Views de Banco de Dados -->
 
 ### Projeto da Interação Humana
