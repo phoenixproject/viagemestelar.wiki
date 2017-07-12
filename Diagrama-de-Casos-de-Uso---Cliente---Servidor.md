@@ -1,4 +1,4 @@
-# Diagramas_De_Caso_De_Uso
+# Diagramas de casos de uso
 
 ###### diagramas_de_caso_de_uso
 
