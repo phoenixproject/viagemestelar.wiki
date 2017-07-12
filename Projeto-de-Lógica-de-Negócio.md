@@ -10,15 +10,15 @@
 
 ###### projeto_da_aplicacao
 
-apresentar diagramas de sequência e mapeamento dos casos de uso para classes
+<!-- apresentar diagramas de sequência e mapeamento dos casos de uso para classes-->
 #### 2.2.2.  Projeto da Interface com Usuário
 
 ##### Projeto da Visão
 
 ###### projeto_da_visao
 
-apresentar protótipos de telas e diagramas de classes UML (caso realizado)
-OBS: Essa visão não tem nada a ver com Views de Banco de Dados
+!<-- apresentar protótipos de telas e diagramas de classes UML (caso realizado)
+OBS: Essa visão não tem nada a ver com Views de Banco de Dados -->
 
 ### Projeto da Interação Humana
 
@@ -26,10 +26,18 @@ OBS: Essa visão não tem nada a ver com Views de Banco de Dados
 
 <!--apresentar diagrama de classes da IU com controladores e diagrama de sequências. Apresentar diagrama com estados de navegação.-->
 
+#### Utilizando a permissão de administrador, a partir da tela de login, a janela principal do sistema permite que se tenha todo um acesso para a tela de gerenciamento de partidas, de usuário e de estatísticas.
+
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_de_estado_modo_admin.png?raw=true "Diagrama de Estado - Modo Admin")
 <br>
+
+#### Utilizando a permissão de usuário, a partir da tela de login, a janela principal do sistema permite que se tenha todo um acesso para a tela de gerenciamento de partidas do usuário logado e de estatísticas.
+
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_de_estado_modo_usuario.png?raw=true "Diagrama de Estado - Modo Usuário")
 <br>
+
+#### A classe AplGame faz a interlocução entre o gestor do jogo e as páginas.
+
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_interface_usuario_servidor.png?raw=true "Diagrama de Interface com o Usuário - Servidor")
 <br>
 
