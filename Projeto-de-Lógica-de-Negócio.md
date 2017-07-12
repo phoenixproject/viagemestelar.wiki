@@ -10,6 +10,8 @@
 
 ###### projeto_da_aplicacao
 
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_aplicacao_servidor.png?raw=true "Modelo de Domínio Servidor")
+
 <!-- apresentar diagramas de sequência e mapeamento dos casos de uso para classes-->
 #### 2.2.2.  Projeto da Interface com Usuário
 
