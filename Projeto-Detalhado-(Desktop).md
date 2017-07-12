@@ -1,12 +1,12 @@
 # Definição da arquitetura de software  
 
-##### diagrama_para_exemplificar_a_solução  
+###### diagrama_para_exemplificar_a_solução  
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_arquitetura_software.png?raw=true "Diagrama de Arquitetura de Software")
 
 # Padrão de Lógica de Negócio
 
-##### Padrao_De_Logica_Negocio
+###### padrao_de_logica_negocio
 
 ### Modelo de Domínio
 
@@ -18,7 +18,7 @@ Justificativa do não Uso: o modelo de roteiro de transação baseia-se na aplic
 
 # Arquitetura de Software
 
-##### arquitetura_de_software
+###### arquitetura_de_software
 
 ## Cliente
 
