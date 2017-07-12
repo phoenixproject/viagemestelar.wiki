@@ -22,13 +22,13 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 9. [Plataforma de Implementação das Tecnologias Utilizadas](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias#plataforma_implementacao_tecnologias)
 
-10. [Atributos de Qualidade e Táticas]](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias#atributos_qualidade_taticas)
+10. [Atributos de Qualidade e Táticas](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias#atributos_qualidade_taticas)
 
 11. [Padrão Lógica de Negócio do Servidor Web](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#padrao_de_logica_negocio)
 
 12. [Padrão Lógica de Negócio do Cliente Desktop](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#padrao_de_logica_negocio)
 
-13. [Projeto de Domínio - Cliente] (https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_cliente)
+13. [Projeto de Domínio - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_cliente)
 
 14. [Projeto de Domínio - Servidor](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_servidor)
 
