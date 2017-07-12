@@ -1,8 +1,12 @@
-### Projeto do Domínio
+### Projeto do Domínio - Cliente
 
-###### projeto_dominio
+###### projeto_dominio_cliente
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_cliente.png?raw=true "Modelo Domínio Cliente")
+
+### Projeto do Domínio - Servidor
+
+###### projeto_dominio_servidor
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Modelo de Domínio Servidor")
 
