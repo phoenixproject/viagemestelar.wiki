@@ -2,9 +2,6 @@
 
 O projeto Viagem Estelar guarda os dados num banco de dados disponível via webservice e utiliza-se de banco de dados MySQL Server.  
 
-## Notação UML
-![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Diagrama de Classe")
-
 # Decisões de Projeto
 
 ###### decisões_de_projeto
