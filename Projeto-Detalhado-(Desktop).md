@@ -4,7 +4,9 @@
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_arquitetura_software.png?raw=true "Diagrama de Arquitetura de Software")
 
-# Padrao_De_Logica_Negocio
+# Padrão de Lógica de Negócio
+
+##### Padrao_De_Logica_Negocio
 
 ### Modelo de Domínio
 
@@ -14,7 +16,9 @@ Justificativa do Uso: o modelo de domínio se baseia na existência de classes q
 
 Justificativa do não Uso: o modelo de roteiro de transação baseia-se na aplicação de casos de uso da regra de negócio. O não uso de classes Apl (de aplicação) neste cliente desktop dá-se pelo fato de que todas as requisições feitas para o controle de gerência de tarefa são a partir de classes de domínio..
 
-# Arquitetura_de_Software
+# Arquitetura de Software
+
+##### arquitetura_de_software
 
 ## Cliente
 
