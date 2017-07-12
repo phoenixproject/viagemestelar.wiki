@@ -234,8 +234,9 @@ ALTER TABLE Tipo_Arma AUTO_INCREMENT = 0;
 delete from Tipo_Nave;
 ALTER TABLE Tipo_Nave AUTO_INCREMENT = 0;
 
+# Dicionário de Dados
 
-# Dicionário_de_dados
+###### dicionario_de_dados
 
 ## Tabela Tipo_Nave 
 #### Coluna: tp_nave
