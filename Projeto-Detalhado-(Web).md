@@ -2,7 +2,7 @@
 
 ## Diagrama de Arquitetura de Software
 
-###### Diagrama_para_exemplificar_a_solução    
+###### diagrama_para_exemplificar_a_solução    
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_arquitetura_software.png?raw=true "Diagrama de Arquitetura de Software")
 
@@ -20,7 +20,7 @@ Justificativa do Uso: o modelo de roteiro de transação baseia-se na aplicaçã
 
 # Arquitetura de Software
 
-###### Arquitetura_de_Software
+###### arquitetura_de_software
 
 ## Servidor
 
