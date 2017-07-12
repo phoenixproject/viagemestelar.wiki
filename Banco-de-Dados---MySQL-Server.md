@@ -2,18 +2,6 @@
 
 O projeto Viagem Estelar guarda os dados num banco de dados disponível via webservice e utiliza-se de banco de dados MySQL Server.  
 
-###### mini-mundo
-
-[Descrição do Mini-Mundo](https://github.com/phoenixproject/viagemestelar/#3_mini_mundo)
-
-# Interface
-
-<!--[Telas do Sistema Mobile](https://github.com/gmatozinho/MimAcher/wiki/Telas-Mobile)-->
-
-# Modelo Conceitual
-## Notação Entidade Relacionamento
-![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_modelo_conceitual.png?raw=true "Modelo Conceitual")
-
 ## Notação UML
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_dominio_problema_servidor.png?raw=true "Diagrama de Classe")
 
