@@ -1,5 +1,67 @@
 Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações sobre o projeto, documentação, políticas e entidades envolvidas. Qualquer duvida só seguir o sumário.
 
+# 1. Análise de Sistemas:
+
+## 1.1 Subsistemas
+
+### 1.1.1 Arquitetura de subsistemas envolvidos
+
+### 1.1.2 Arquitetura de Software (Servidor)
+
+### 1.1.3 Arquitetura de Software (Cliente)
+
+## 1.2 Modelagem de Casos de Uso
+
+## 1.3 Modelagem Estrutural (Modelo Conceitual)
+
+### 1.3.1 Modelo Conceitual - Cliente - Especificações
+
+### 1.3.2 Modelo Conceitual - Servidor/Usuário - Especificações
+
+### 1.3.3 Modelo Conceitual - Servidor/Administrador - Especificações
+
+## 1.4 Modelagem Comportamental
+
+### 1.4.1 Diagramas Comportamentais da Análise
+
+### 1.4.2 Diagramas de Estados
+
+## 1.5 Dicionário de Dados
+
+### 1.5.1 Modelo Físico do banco de dados 
+
+# 2. Projeto de Sistemas
+
+## 2.1 Projeto Arquitetural
+
+### 2.1.1 Plataforma de Implementação e Tecnologias
+
+### 2.1.2 Atributos de Qualidade e Táticas
+
+### 2.1.3 Arquitetura de Software
+
+#### 2.1.1.1 Padrão de Lógica de Negócio Servidor Web
+
+#### 2.1.1.2 Padrão de Lógica de Negócio Desktop
+
+## 2.2. Projeto Detalhado
+
+### 2.2.1. Projeto da Lógica de Negócio
+
+#### 2.2.1.1 Projeto de Interface com Usuário
+
+#### 2.2.1.2 Projeto de Domínio
+
+##### 2.2.1.2.1 Projeto de Domínio - Cliente - Especificações
+
+##### 2.2.1.2.2 Projeto de Domínio - Servidor - Especificações
+
+#### 2.2.1.3 Projeto da Aplicação
+
+#### 2.2.1.4 Projeto DAO
+
+##### 2.2.1.2.1 Projeto de Domínio - Especificações
+
 # Sumário:
 
 1. [Home](https://github.com/phoenixproject/template/wiki) 
