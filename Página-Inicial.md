@@ -29,8 +29,11 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   1.4.2 Diagramas de Estados<br/>
  1.5 Dicionário de Dados<br/>
   1.5.1 Modelo Físico do banco de dados<br/>
-2. Projeto de Sistemas<br/>
- 2.1 Projeto Arquitetural<br/>
+
+# Projeto de Sistemas
+
+2. [Projeto de Sistemas]<br/>
+ 2.1 [Projeto Arquitetural](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#diagrama_para_exemplificar_a_solu%C3%A7%C3%A3o)<br/>
   2.1.1 Plataforma de Implementação e Tecnologias<br/>
   2.1.2 Atributos de Qualidade e Táticas<br/>
   2.1.3 Arquitetura de Software<br/>
