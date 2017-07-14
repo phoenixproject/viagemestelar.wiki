@@ -51,11 +51,11 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   2.2.3. Projeto da Persistência de Dados<br/>
  2.4. Padrões<br/>
   2.4.1 Padrões Arquiteturais<br/>
-  2.4.2 Padrões de Projeto<br/>
+  2.4.2 [Padrões de Projeto](https://github.com/phoenixproject/viagemestelar/wiki/Padr%C3%B5es-de-Projeto#padroes_de_projeto)<br/>
 
 # Banco de Dados
 
-3 [Banco de Dados (BD)](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server)<br/>
+3. [Banco de Dados (BD)](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server)<br/>
  3.1 [Decisões do Projeto](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#decis%C3%B5es_de_projeto)<br/>
  3.2 [Modelo Lógico](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_logico)<br/>
  3.3 [MODELO FÍSICO](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_fisico)<br/>
