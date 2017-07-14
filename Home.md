@@ -17,7 +17,7 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
  2.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#subsistemas-1)<br/>
   2.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-<br/>Detalhado-(Web))<br/>
   2.1.2 [Diagramas de Casos de Uso - Cliente (jogo)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#diagramas_de_caso_de_uso)<br/>
-  2.1.3 [Modelagem Estrutural (Modelo Conceitual)(https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual)<br/>
+  2.1.3 [Modelagem Estrutural (Modelo Conceitual)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual)<br/>
   1.1.2. [Arquitetura de Software (Servidor)](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/> 
   1.1.3. [Arquitetura de Software (Cliente)]<br/>
 
