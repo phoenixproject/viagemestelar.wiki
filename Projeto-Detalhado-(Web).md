@@ -1,5 +1,9 @@
 # Definição da arquitetura de software  
 
+## Subsistemas
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_de_subsistemas.png?raw=true "Diagrama de Subsistemas")
+
 ## Diagrama de Arquitetura de Software
 
 ###### diagrama_para_exemplificar_a_solução    
