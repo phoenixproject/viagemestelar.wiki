@@ -12,7 +12,7 @@
 
 ###### diagramas_de_caso_de_uso
 
-Diagramas de Casos de Uso do jogo:
+Diagrama de Caso de Uso do jogo: Escolher Jogar
 
 | Atributo | Valor |
 | --- | --- | 
@@ -37,6 +37,8 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_tela_inicial_cliente.png?raw=true "Caso de Uso - Logar no Jogo)")
 
+Diagrama de Caso de Uso do jogo: Parametrizar Jogo
+
 | Atributo | Valor |
 | --- | --- | 
 | Nome do Caso de Uso | Parametrizar Jogo | 
@@ -59,6 +61,8 @@ Protótipo de tela de login:
 Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_tela_inicial_cliente.png?raw=true "Caso de Uso - Logar no Jogo)")
+
+Diagrama de Caso de Uso do jogo: Escolher Login
 
 | Atributo | Valor |
 | --- | --- | 
@@ -83,6 +87,8 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_tela_inicial_cliente.png?raw=true "Caso de Uso - Logar no Jogo)")
 
+Diagrama de Caso de Uso do jogo: Logar no Cliente
+
 | Atributo | Valor |
 | --- | --- | 
 | Nome do Caso de Uso | Logar no cliente | 
@@ -106,9 +112,11 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_logar_jogo_cliente.png?raw=true "Caso de Uso - Logar no Jogo)")
 
+Diagrama de Caso de Uso do jogo: Alterar Opções no Cliente
+
 | Atributo | Valor |
 | --- | --- | 
-| Nome do Caso de Uso | Opções no cliente | 
+| Nome do Caso de Uso | Alterar Opções no cliente | 
 | Objetivo: | Alterar nível de dificuldade do jogo |
 | RFs: | RF01 |
 | Atores: | Usuário (jogador) | 
@@ -128,6 +136,8 @@ Protótipo de tela de login:
 Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_alterar_parametros_cliente.png?raw=true "Caso de Uso - Alterar Parâmetros do Jogo)")
+
+Diagrama de Caso de Uso do jogo: Cadastrar Login
 
 | Atributo | Valor |
 | --- | --- | 
@@ -154,6 +164,8 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_alterar_parametros_cliente.png?raw=true "Caso de Uso - Alterar Parâmetros do Jogo)")
 
+Diagrama de Caso de Uso do jogo: Atirar com a Nave
+
 | Atributo | Valor |
 | --- | --- | 
 | Nome do Caso de Uso | Atirar com a Nave | 
@@ -176,6 +188,8 @@ Protótipo de tela do jogo:
 Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_atirar_nave_cliente.png?raw=true "Caso de Uso - Atirar com a Nave)")
+
+Diagrama de Caso de Uso do jogo: Ver ranking do jogo
 
 | Atributo | Valor |
 | --- | --- | 
@@ -200,6 +214,8 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_ver_ranking_jogo_cliente.png?raw=true "Caso de Uso - Atirar com a Nave)")
 
+Diagrama de Caso de Uso do jogo: Logar no Servidor
+
 | Atributo | Valor |
 | --- | --- | 
 | Nome do Caso de Uso | Logar no Servidor | 
@@ -222,6 +238,8 @@ Protótipo de tela de login:
 Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_logar_servidor.png?raw=true "Caso de Uso - Logar no Servidor)")
+
+Diagrama de Caso de Uso do jogo: Ver ranking do jogo no servidor
 
 | Atributo | Valor |
 | --- | --- | 
