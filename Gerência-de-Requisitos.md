@@ -2,19 +2,20 @@
 
 ###### motivacao_e_proposito
 
-O projeto Viagem Estelar surgiu a partir da necessidade de se construir um jogo não só com características de um shooter, mas também, desejavelmente, de estimular o raciocínio para montar quebra cabeças durante a execução do jogo. 
+O projeto Viagem Estelar surgiu a partir da necessidade de se construir um jogo não só com características de um shooter, mas também, desejavelmente, de estimular o raciocínio para montar quebra cabeças durante a execução do jogo. Este jogo preza pela simplicidade tanto em uso, quanto descrição.
 
 ## 2 - Personas
 
 ###### personas
 
-Os usuários deste sistema de jogo prezam prezam pela ação e interação constante que estimule a adrenalina.
+Os usuários deste sistema de jogo prezam prezam pela ação e interação constante que estimule a adrenalina e que também são em sua maioria público casual, pessoas que não tem pretensão de se ater a jogos com histórias longas ou grandes tramas. O público casual gosta de jogar tanto em salas de espera em consultórios médicos, quanto em transportes coletivos apenas com o intuito de se distrair ou passar o tempo.
 
 ## 3 - Mini Mundo
 
 ###### minimundo
 
 Viagem Estelar se trata de um jogo de tiro no estilo nave (shooter) que permite ao usuário percorrer por um trajeto em um ambiente espacial onde outros inimigos poderão ser abatidos para acumular pontos para abrir caminho durante o jogo e desejavelmente, ao mesmo tempo montar um quebra cabeças, fazer combinações entre tipos de armas e naves distintas, armazenando as pontuações no servidor, bem como os tipos de atividades que estão acontecendo (login, ganhou, perdeu, etc).
+
 O jogo exibe uma nave que percorre o Universo lançado seus tiros em asteróides e naves inimigas com o intuito de ganhar pontuação para serem posteriormente armazenadas em um servidor na internet. Este servidor possui uma área para gerenciamento de dados pessoais que o usuário poderá acessar e que os administradores do sistema poderão retirar relatórios de atividades ou gerenciar atividades do usuário.
 
 ## 4 - Requisitos de Usuários
