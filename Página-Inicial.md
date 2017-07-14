@@ -15,15 +15,14 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 2. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#analise_de_sistemas) <br/>
  2.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#subsistemas-1)<br/>
-  2.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-<br/>Detalhado-(Web))<br/>
-  2.1.2 [Diagramas de Casos de Uso - Cliente (jogo)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#diagramas_de_caso_de_uso)<br/>
-  2.1.3 [Modelagem Estrutural (Modelo Conceitual)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual)<br/>
-  1.1.2. [Arquitetura de Software (Servidor)](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/> 
-  1.1.3. [Arquitetura de Software (Cliente)]<br/>
-
-  1.3.1 Modelo Conceitual - Cliente - Especificações<br/>
-  1.3.2 Modelo Conceitual - Servidor/Usuário - Especificações<br/>
-  1.3.3 Modelo Conceitual - Servidor/Administrador - Especificações<br/>
+  2.1.1. [Arquitetura de subsistemas envolvidos - Web](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#arquitetura_de_software)<br/>
+  2.1.2. [Arquitetura de subsistemas envolvidos - Desktop](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#cliente)<br/>
+  2.1.3 [Diagramas de Casos de Uso - Cliente (jogo)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#diagramas_de_caso_de_uso)<br/>
+  2.1.4 [Modelagem Estrutural (Modelo Conceitual)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual)<br/>
+  2.1.5 [Arquitetura de Software](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#diagrama_para_exemplificar_a_solu%C3%A7%C3%A3o)<br/> 
+  2.1.6 [Modelo Conceitual - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_cliente)<br/>
+  2.1.7 [Modelo Conceitual - Servidor/Usuário](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_usuario_servidor)<br/>
+  2.1.8 [Modelo Conceitual - Servidor/Administrador](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_administrador_servidor)<br/>
  1.4 Modelagem Comportamental<br/>
   1.4.1 Diagramas Comportamentais da Análise<br/>
   1.4.2 Diagramas de Estados<br/>
