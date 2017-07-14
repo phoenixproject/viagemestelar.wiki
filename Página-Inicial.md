@@ -23,9 +23,7 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   2.1.6 [Modelo Conceitual - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_cliente)<br/>
   2.1.7 [Modelo Conceitual - Servidor/Usuário](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_usuario_servidor)<br/>
   2.1.8 [Modelo Conceitual - Servidor/Administrador](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#modelo_conceitual_administrador_servidor)<br/>
- 1.4 Modelagem Comportamental<br/>
-  1.4.1 Diagramas Comportamentais da Análise<br/>
-  1.4.2 Diagramas de Estados<br/>
+  2.1.9 [Diagramas de Estados de Navegação](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_interacao_humana)<br/>
 
 # Projeto de Sistemas
 
@@ -43,8 +41,8 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
    2.2.1.4 Projeto DAO<br/>
     2.2.1.2.1 Projeto de Domínio - Especificações<br/>
   2.2.2. Projeto da Interface com Usuário<br/>
-   2.2.2.1 Projeto da Visão<br/>
-   2.2.2.2 Projeto da Interação Humana<br/>
+   2.2.2.1 [Projeto da Visão](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#a-classe-aplgame-faz-a-interlocu%C3%A7%C3%A3o-entre-o-gestor-do-jogo-e-as-p%C3%A1ginas)<br/>
+   2.2.2.2 [Projeto da Interação Humana](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_interacao_humana)<br/>
   2.2.3. Projeto da Persistência de Dados<br/>
  2.4. Padrões<br/>
   2.4.1 Padrões Arquiteturais<br/>
