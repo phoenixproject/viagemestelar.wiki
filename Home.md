@@ -34,19 +34,18 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   3.1.3 [Projeto de Lógica de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_logica_negocio_servidor)<br/>  
   3.1.4 [Padrão da Lógica de Negócio - Servidor](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#padrao_de_logica_negocio)<br/>
   3.1.5 [Padrão da Lógica de Negócio - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#padrao_de_logica_negocio)<br/>
-   2.2.1.1 Projeto de Interface com Usuário<br/>
-   2.2.1.2 [Projeto de Domínio - Cliente - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_cliente)<br/>
-   2.2.1.3 [Projeto de Domínio - Servidor - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_servidor)<br/>
-   2.2.1.4 [Projeto da Aplicação](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_aplicacao)<br/>
-   2.2.1.4 Projeto DAO<br/>
-    2.2.1.2.1 Projeto de Domínio - Especificações<br/>
-  2.2.2. Projeto da Interface com Usuário<br/>
-   2.2.2.1 [Projeto da Visão](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#a-classe-aplgame-faz-a-interlocu%C3%A7%C3%A3o-entre-o-gestor-do-jogo-e-as-p%C3%A1ginas)<br/>
-   2.2.2.2 [Projeto da Interação Humana](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_interacao_humana)<br/>
-  2.2.3. Projeto da Persistência de Dados<br/>
- 2.4. Padrões<br/>
-  2.4.1 Padrões Arquiteturais<br/>
-  2.4.2 [Padrões de Projeto](https://github.com/phoenixproject/viagemestelar/wiki/Padr%C3%B5es-de-Projeto#padroes_de_projeto)<br/>
+  3.1.6 Projeto de Interface com Usuário <br/>
+  3.1.7 [Projeto de Domínio - Cliente - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_cliente)<br/>
+  3.1.8 [Projeto de Domínio - Servidor - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_servidor)<br/>
+  3.1.9 [Projeto da Aplicação](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_aplicacao)<br/>
+  3.1.10 Projeto Persistência de Dados<br/>
+  3.1.11 Projeto de Domínio - Especificações<br/>
+  3.1.12 Projeto da Interface com Usuário<br/>
+  3.1.13 [Projeto da Visão](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#a-classe-aplgame-faz-a-interlocu%C3%A7%C3%A3o-entre-o-gestor-do-jogo-e-as-p%C3%A1ginas)<br/>
+  3.1.14 [Projeto da Interação Humana](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_interacao_humana)<br/>
+  3.1.15 [Padrões Arquiteturais - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#arquitetura-de-software)<br/>
+  3.1.16 [Padrões Arquiteturais - Servidor](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#diagrama_para_exemplificar_a_solu%C3%A7%C3%A3o)<br/>
+  3.1.17 [Padrões de Projeto](https://github.com/phoenixproject/viagemestelar/wiki/Padr%C3%B5es-de-Projeto#padroes_de_projeto)<br/>
 
 # Banco de Dados
 
