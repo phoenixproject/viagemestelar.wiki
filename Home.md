@@ -7,79 +7,43 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   1.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-<br/>Detalhado-(Web))<br/>
   1.1.2. [Arquitetura de Software (Servidor)](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/> 
   1.1.3. [Arquitetura de Software (Cliente)]<br/>
-1.2 [Modelagem de Casos de Uso]<br/>
-
-## 1.3 Modelagem Estrutural (Modelo Conceitual)
-
-### 1.3.1 Modelo Conceitual - Cliente - Especificações
-
-### 1.3.2 Modelo Conceitual - Servidor/Usuário - Especificações
-
-### 1.3.3 Modelo Conceitual - Servidor/Administrador - Especificações
-
-## 1.4 Modelagem Comportamental
-
-### 1.4.1 Diagramas Comportamentais da Análise
-
-### 1.4.2 Diagramas de Estados
-
-## 1.5 Dicionário de Dados
-
-### 1.5.1 Modelo Físico do banco de dados 
-
-# 2. Projeto de Sistemas
-
-## 2.1 Projeto Arquitetural
-
-### 2.1.1 Plataforma de Implementação e Tecnologias
-
-### 2.1.2 Atributos de Qualidade e Táticas
-
-### 2.1.3 Arquitetura de Software
-
-#### 2.1.1.1 Padrão de Lógica de Negócio Servidor Web
-
-#### 2.1.1.2 Padrão de Lógica de Negócio Desktop
-
-## 2.2. Projeto Detalhado
-
-### 2.2.1. Projeto da Lógica de Negócio
-
-#### 2.2.1.1 Projeto de Interface com Usuário
-
-#### 2.2.1.2 Projeto de Domínio
-
-##### 2.2.1.2.1 Projeto de Domínio - Cliente - Especificações
-
-##### 2.2.1.2.2 Projeto de Domínio - Servidor - Especificações
-
-#### 2.2.1.3 Projeto da Aplicação
-
-#### 2.2.1.4 Projeto DAO
-
-##### 2.2.1.2.1 Projeto de Domínio - Especificações
-
-### 2.2.2. Projeto da Interface com Usuário
-
-#### 2.2.2.1 Projeto da Visão
-
-#### 2.2.2.2 Projeto da Interação Humana
-
-### 2.2.3. Projeto da Persistência de Dados
-
-## 2.4. Padrões
-
-### 2.4.1 Padrões Arquiteturais
-
-### 2.4.2 Padrões de Projeto
-
-## 3. Banco de Dados (BD)
-
-### 3.1 Decisões do Projeto
-
-### 3.2 Modelo Lógico
-
-### 3.3 MODELO FÍSICO
+ 1.2 [Modelagem de Casos de Uso]<br/>
+ 1.3 Modelagem Estrutural (Modelo Conceitual)<br/>
+  1.3.1 Modelo Conceitual - Cliente - Especificações<br/>
+  1.3.2 Modelo Conceitual - Servidor/Usuário - Especificações<br/>
+  1.3.3 Modelo Conceitual - Servidor/Administrador - Especificações<br/>
+ 1.4 Modelagem Comportamental<br/>
+  1.4.1 Diagramas Comportamentais da Análise<br/>
+  1.4.2 Diagramas de Estados<br/>
+ 1.5 Dicionário de Dados<br/>
+  1.5.1 Modelo Físico do banco de dados<br/>
+2. Projeto de Sistemas<br/>
+ 2.1 Projeto Arquitetural<br/>
+  2.1.1 Plataforma de Implementação e Tecnologias<br/>
+  2.1.2 Atributos de Qualidade e Táticas<br/>
+  2.1.3 Arquitetura de Software<br/>
+   2.1.1.1 Padrão de Lógica de Negócio Servidor Web<br/>
+   2.1.1.2 Padrão de Lógica de Negócio Desktop<br/>
+ 2.2. Projeto Detalhado<br/>
+  2.2.1. Projeto da Lógica de Negócio<br/>
+   2.2.1.1 Projeto de Interface com Usuário<br/>
+   2.2.1.2 Projeto de Domínio<br/>
+    2.2.1.2.1 Projeto de Domínio - Cliente - Especificações<br/>
+    2.2.1.2.2 Projeto de Domínio - Servidor - Especificações<br/>
+   2.2.1.3 Projeto da Aplicação<br/>
+   2.2.1.4 Projeto DAO<br/>
+    2.2.1.2.1 Projeto de Domínio - Especificações<br/>
+  2.2.2. Projeto da Interface com Usuário<br/>
+   2.2.2.1 Projeto da Visão<br/>
+   2.2.2.2 Projeto da Interação Humana<br/>
+  2.2.3. Projeto da Persistência de Dados<br/>
+ 2.4. Padrões<br/>
+  2.4.1 Padrões Arquiteturais<br/>
+  2.4.2 Padrões de Projeto<br/>
+3. Banco de Dados (BD)<br/>
+ 3.1 Decisões do Projeto<br/>
+ 3.2 Modelo Lógico<br/>
+ 3.3 MODELO FÍSICO<br/>
 
 
 # Sumário:
