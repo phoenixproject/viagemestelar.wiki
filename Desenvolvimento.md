@@ -264,6 +264,28 @@ Digrama de Caso de Uso:
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_caso_de_uso_ver_ranking_jogo_servidor.png?raw=true "Caso de Uso - Ver ranking no servidor)")
 
+# Modelo Conceitual
+
+###### modelo_conceitual
+
+Modelo Conceitual representando a rotina do Usuário no Cliente.
+
+###### modelo_conceitual_cliente
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_modelo_conceitual_cliente_usuario.png?raw=true "Modelo Conceitual - Cliente (Usuario)")
+
+Modelo Conceitual representando a rotina do Usuário no Servidor.
+
+###### modelo_conceitual_usuario_servidor
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_modelo_conceitual_servidor_usuario.png?raw=true "Modelo Conceitual - Cliente (Usuario)")
+
+Modelo Conceitual representando a rotina do Administrador no Servidor.
+
+###### modelo_conceitual_administrador_servidor
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_modelo_conceitual_servidor_administrador.png?raw=true "Modelo Conceitual - Cliente (Usuario)")
+
 <br>
 protótipos: https://balsamiq.com/products/mockups/
 fonte: https://pt.slideshare.net/natanaelsimoes/descrio-formal-de-casos-de-uso
