@@ -26,8 +26,6 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
  1.4 Modelagem Comportamental<br/>
   1.4.1 Diagramas Comportamentais da Análise<br/>
   1.4.2 Diagramas de Estados<br/>
- 1.5 Dicionário de Dados<br/>
-  1.5.1 Modelo Físico do banco de dados<br/>
 
 # Projeto de Sistemas
 
@@ -40,7 +38,7 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
   3.1.5 [Padrão da Lógica de Negócio - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#padrao_de_logica_negocio)<br/>
    2.2.1.1 Projeto de Interface com Usuário<br/>
    2.2.1.2 [Projeto de Domínio - Cliente - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_cliente)<br/>
-   2.2.1.3 [Projeto de Domínio - Servidor - Especificações(https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_servidor)<br/>
+   2.2.1.3 [Projeto de Domínio - Servidor - Especificações](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_dominio_servidor)<br/>
    2.2.1.4 [Projeto da Aplicação](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_da_aplicacao)<br/>
    2.2.1.4 Projeto DAO<br/>
     2.2.1.2.1 Projeto de Domínio - Especificações<br/>
@@ -56,9 +54,11 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 3. [Banco de Dados (BD)](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server)<br/>
  3.1 [Decisões do Projeto](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#decis%C3%B5es_de_projeto)<br/>
- 3.2 [Modelo Lógico](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_logico)<br/>
- 3.3 [MODELO FÍSICO](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_fisico)<br/>
-
+ 3.2 [Descrição dos Dados](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#usuario)<br/>
+ 3.3 [Dicionário de Dados](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#dicionario_de_dados)<br/>
+ 3.4 [Modelo Lógico](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_logico)<br/>
+ 3.5 [Script Criação e Limpeza de Tabelas](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_fisico)<br/>
+ 3.5 [Modelo Físico](https://github.com/phoenixproject/viagemestelar/wiki/Banco-de-Dados---MySQL-Server#modelo_fisico)<br/>
 
 # Sumário:
 
