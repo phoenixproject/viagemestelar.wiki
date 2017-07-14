@@ -2,9 +2,9 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 # 1. Análise de Sistemas:
 
-1. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))
- 1.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))
-  1.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))
+1. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) <br/>
+ 1.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/>
+  1.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-<br/>Detalhado-(Web))<br/>
   1.1.2. [Arquitetura de Software (Servidor)](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) 
 
 ### 1.1.3 Arquitetura de Software (Cliente)
