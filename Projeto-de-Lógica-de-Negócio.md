@@ -1,6 +1,8 @@
-### Projeto de Lógica de Negócio - Servidor
+### Projeto de Lógica de Negócio (Aplicação) - Servidor
 
 ###### projeto_logica_negocio_servidor
+
+Projeto de Lógica de Negócio (Aplicação) no Servidor com classe AplUsuario.
 
 ![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_logica_negocio.png?raw=true "Modelo Lógica de Negócio - Servior")
 
