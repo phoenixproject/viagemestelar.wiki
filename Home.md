@@ -1,6 +1,15 @@
 Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações sobre o projeto, documentação, políticas e entidades envolvidas. Qualquer duvida só seguir o sumário.
 
-# 1. Análise de Sistemas:
+# Gerência de Requisitos
+
+1. [Gerência de Requisitos](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos)<br/>
+ 1.1. [Motivação e Propósito do Sistema](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos)<br/>
+ 1.2 [Personas](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#personas)<br/>
+ 1.3 [Mini Mundo](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#minimundo)<br/>
+ 1.4 [Requisitos de Usuários](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_de_usuarios)<br/>
+ 1.4.1 [Requisitos Funcionais](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_funcionais)<br/>
+ 1.3 [Requisitos Não Funcionais](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_nao_funcionais)<br/>
+ 1.3 [Regras de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#regras_de_negocio)<br/>
 
 1. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) <br/>
  1.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/>
