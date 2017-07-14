@@ -1,5 +1,7 @@
 # Análise de Sistemas
 
+###### analise_de_sistemas
+
 ## Subsistemas
 
 ###### subsistemas
@@ -9,6 +11,8 @@
 # Diagramas de Casos de Uso
 
 ###### diagramas_de_caso_de_uso
+
+Diagramas de Casos de Uso do jogo:
 
 | Atributo | Valor |
 | --- | --- | 
