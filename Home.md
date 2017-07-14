@@ -31,7 +31,7 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
  3.1 [Projeto Arquitetural](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#diagrama_para_exemplificar_a_solu%C3%A7%C3%A3o)<br/>
   3.1.1 [Plataforma de Implementação e Tecnologias](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias)<br/>
   3.1.2 [Atributos de Qualidade e Táticas](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias#atributos_qualidade_taticas)<br/>
-  3.1.3 [Projeto de Lógica de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_logica_negocio_servidor) 
+  3.1.3 [Projeto de Lógica de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-de-L%C3%B3gica-de-Neg%C3%B3cio#projeto_logica_negocio_servidor)<br/> 
   3.1.4 [Padrão da Lógica de Negócio - Servidor](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#padrao_de_logica_negocio)<br/>
   3.1.5 [Padrão da Lógica de Negócio - Cliente](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Desktop)#padrao_de_logica_negocio)<br/>
   3.1.6 Projeto de Interface com Usuário <br/>
