@@ -1,1 +1,0 @@
-# Projeto_da_Interação_Humana
