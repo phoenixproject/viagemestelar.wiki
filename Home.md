@@ -8,15 +8,17 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
  1.3 [Mini Mundo](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#minimundo)<br/>
  1.4 [Requisitos de Usuários](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_de_usuarios)<br/>
  1.4.1 [Requisitos Funcionais](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_funcionais)<br/>
- 1.3 [Requisitos Não Funcionais](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_nao_funcionais)<br/>
- 1.3 [Regras de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#regras_de_negocio)<br/>
+ 1.4.2 [Requisitos Não Funcionais](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#requisitos_nao_funcionais)<br/>
+ 1.4.3 [Regras de Negócio](https://github.com/phoenixproject/viagemestelar/wiki/Ger%C3%AAncia-de-Requisitos#regras_de_negocio)<br/>
 
-1. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) <br/>
- 1.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/>
+# Desenvolvimento do Sistema
+
+2. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#analise_de_sistemas) <br/>
+ 2.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#subsistemas-1)<br/>
   1.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-<br/>Detalhado-(Web))<br/>
+ 1.1.2 [Diagramas de Casos de Uso - Cliente (jogo)](https://github.com/phoenixproject/viagemestelar/wiki/Desenvolvimento#diagramas_de_caso_de_uso)<br/>
   1.1.2. [Arquitetura de Software (Servidor)](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web))<br/> 
   1.1.3. [Arquitetura de Software (Cliente)]<br/>
- 1.2 [Modelagem de Casos de Uso]<br/>
  1.3 Modelagem Estrutural (Modelo Conceitual)<br/>
   1.3.1 Modelo Conceitual - Cliente - Especificações<br/>
   1.3.2 Modelo Conceitual - Servidor/Usuário - Especificações<br/>
