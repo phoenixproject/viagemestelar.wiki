@@ -1,3 +1,9 @@
+### Projeto de Lógica de Negócio - Servidor
+
+###### projeto_logica_negocio_servidor
+
+![Alt text](https://github.com/phoenixproject/viagemestelar/blob/master/_MEDIA/diagrama_logica_negocio.png?raw=true "Modelo Lógica de Negócio - Servior")
+
 ### Projeto do Domínio - Cliente
 
 ###### projeto_dominio_cliente
