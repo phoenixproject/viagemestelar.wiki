@@ -62,6 +62,29 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 ##### 2.2.1.2.1 Projeto de Domínio - Especificações
 
+### 2.2.2. Projeto da Interface com Usuário
+
+#### 2.2.2.1 Projeto da Visão
+
+#### 2.2.2.2 Projeto da Interação Humana
+
+### 2.2.3. Projeto da Persistência de Dados
+
+## 2.4. Padrões
+
+### 2.4.1 Padrões Arquiteturais
+
+### 2.4.2 Padrões de Projeto
+
+## 3. Banco de Dados (BD)
+
+### 3.1 Decisões do Projeto
+
+### 3.2 Modelo Lógico
+
+### 3.3 MODELO FÍSICO
+
+
 # Sumário:
 
 1. [Home](https://github.com/phoenixproject/template/wiki) 
