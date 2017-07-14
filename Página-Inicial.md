@@ -34,8 +34,8 @@ Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações so
 
 2. [Projeto de Sistemas]<br/>
  2.1 [Projeto Arquitetural](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)#diagrama_para_exemplificar_a_solu%C3%A7%C3%A3o)<br/>
-  2.1.1 Plataforma de Implementação e Tecnologias<br/>
-  2.1.2 Atributos de Qualidade e Táticas<br/>
+  2.1.1 [Plataforma de Implementação e Tecnologias](https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias)<br/>
+  2.1.2 [Atributos de Qualidade e Táticas(https://github.com/phoenixproject/viagemestelar/wiki/Plataforma-de-Implementa%C3%A7%C3%A3o-e-Tecnologias#atributos_qualidade_taticas)<br/>
   2.1.3 Arquitetura de Software<br/>
    2.1.1.1 Padrão de Lógica de Negócio Servidor Web<br/>
    2.1.1.2 Padrão de Lógica de Negócio Desktop<br/>
