@@ -1,6 +1,6 @@
 Bem-Vindo a wiki do projeto Viagem Estelar! Aqui você encontra informações sobre o projeto, documentação, políticas e entidades envolvidas. Qualquer duvida só seguir o sumário.
 
-# 1. [Análise de Sistemas:](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) 
+# 1. Análise de Sistemas:
 
 1.1. [Subsistemas](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) 
 1.1.1. [Arquitetura de subsistemas envolvidos](https://github.com/phoenixproject/viagemestelar/wiki/Projeto-Detalhado-(Web)) 
